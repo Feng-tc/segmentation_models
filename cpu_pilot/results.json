@@ -1,0 +1,2129 @@
+{
+  "dataset": "Oxford-IIIT Pet official lists; accessible JPEG/trimap subset from yimingshi/ViT-FineTune @ 1cc46adc2014ae0f8d67cc55a84d2022886b0364",
+  "seed": 2026,
+  "sample_ids": {
+    "train": [
+      "pug_179",
+      "japanese_chin_14",
+      "Ragdoll_110",
+      "newfoundland_162",
+      "scottish_terrier_146",
+      "Ragdoll_16",
+      "newfoundland_144",
+      "yorkshire_terrier_182",
+      "pomeranian_137",
+      "english_setter_180",
+      "Ragdoll_135",
+      "shiba_inu_126",
+      "Maine_Coon_167",
+      "newfoundland_177",
+      "american_pit_bull_terrier_132",
+      "Sphynx_200",
+      "Persian_182",
+      "Egyptian_Mau_178",
+      "great_pyrenees_162",
+      "Bengal_180",
+      "keeshond_116",
+      "american_bulldog_131",
+      "Abyssinian_103",
+      "Sphynx_175",
+      "basset_hound_187",
+      "Ragdoll_145",
+      "yorkshire_terrier_141",
+      "Persian_16",
+      "Persian_10",
+      "British_Shorthair_160",
+      "Bengal_178",
+      "pomeranian_110",
+      "Bengal_109",
+      "scottish_terrier_11",
+      "basset_hound_171",
+      "pomeranian_138",
+      "english_setter_102",
+      "British_Shorthair_109",
+      "wheaten_terrier_126",
+      "boxer_127",
+      "english_setter_109",
+      "Egyptian_Mau_149",
+      "Russian_Blue_146",
+      "Siamese_155",
+      "shiba_inu_122",
+      "Bengal_124",
+      "american_pit_bull_terrier_109",
+      "american_pit_bull_terrier_100",
+      "beagle_160",
+      "german_shorthaired_115",
+      "chihuahua_151",
+      "pomeranian_189",
+      "beagle_108",
+      "wheaten_terrier_101",
+      "american_bulldog_127",
+      "newfoundland_151",
+      "Bombay_140",
+      "Birman_153",
+      "yorkshire_terrier_190",
+      "staffordshire_bull_terrier_186",
+      "basset_hound_151",
+      "yorkshire_terrier_18",
+      "samoyed_180",
+      "Bombay_191",
+      "yorkshire_terrier_189",
+      "wheaten_terrier_142",
+      "american_bulldog_158",
+      "miniature_pinscher_109",
+      "Bombay_104",
+      "pomeranian_142",
+      "British_Shorthair_190",
+      "leonberger_129",
+      "newfoundland_141",
+      "staffordshire_bull_terrier_194",
+      "wheaten_terrier_167",
+      "samoyed_16",
+      "pug_139",
+      "Russian_Blue_128",
+      "basset_hound_161",
+      "wheaten_terrier_135"
+    ],
+    "feedback": [
+      "pomeranian_107",
+      "keeshond_112",
+      "wheaten_terrier_108",
+      "japanese_chin_168",
+      "saint_bernard_173",
+      "pomeranian_17",
+      "Maine_Coon_121",
+      "german_shorthaired_166",
+      "Russian_Blue_14",
+      "yorkshire_terrier_125",
+      "miniature_pinscher_103",
+      "samoyed_166",
+      "Abyssinian_132",
+      "leonberger_150",
+      "Bombay_146",
+      "saint_bernard_165",
+      "Bengal_162",
+      "american_bulldog_103"
+    ],
+    "validation": [
+      "beagle_183",
+      "chihuahua_129",
+      "havanese_111",
+      "shiba_inu_147",
+      "shiba_inu_176",
+      "Birman_137",
+      "shiba_inu_125",
+      "Birman_122",
+      "keeshond_14",
+      "keeshond_140",
+      "yorkshire_terrier_147",
+      "scottish_terrier_169",
+      "beagle_163",
+      "shiba_inu_173",
+      "scottish_terrier_186",
+      "great_pyrenees_110",
+      "boxer_190",
+      "basset_hound_116"
+    ],
+    "test": [
+      "Abyssinian_99",
+      "newfoundland_70",
+      "pomeranian_64",
+      "keeshond_196",
+      "basset_hound_78",
+      "Birman_36",
+      "great_pyrenees_37",
+      "Bengal_58",
+      "Persian_41",
+      "staffordshire_bull_terrier_61",
+      "japanese_chin_50",
+      "Abyssinian_68",
+      "wheaten_terrier_98",
+      "leonberger_196",
+      "american_pit_bull_terrier_33",
+      "saint_bernard_25",
+      "Birman_52",
+      "Persian_22",
+      "japanese_chin_26",
+      "basset_hound_20",
+      "basset_hound_197",
+      "shiba_inu_8",
+      "yorkshire_terrier_50",
+      "yorkshire_terrier_49",
+      "Persian_30",
+      "english_setter_55",
+      "yorkshire_terrier_62",
+      "yorkshire_terrier_193",
+      "samoyed_91",
+      "pomeranian_41",
+      "english_setter_72",
+      "english_cocker_spaniel_93",
+      "Persian_266",
+      "american_pit_bull_terrier_199",
+      "scottish_terrier_28",
+      "american_pit_bull_terrier_197",
+      "Bombay_2",
+      "english_cocker_spaniel_42",
+      "boxer_51",
+      "Abyssinian_65",
+      "Russian_Blue_244",
+      "pomeranian_40",
+      "pug_73",
+      "Abyssinian_93",
+      "japanese_chin_71",
+      "samoyed_62",
+      "miniature_pinscher_80",
+      "leonberger_70",
+      "staffordshire_bull_terrier_200"
+    ]
+  },
+  "image_size": 96,
+  "batch_size": 8,
+  "initial_steps": 120,
+  "branch_steps": 16,
+  "rounds": 3,
+  "optimizer": "AdamW",
+  "learning_rate": 0.0003,
+  "cpu_threads": 4,
+  "torch": "2.14.0+cpu",
+  "model_parameters": 11743218,
+  "initial_seconds": 16.827759599953424,
+  "initial_loss": 0.3742772862315178,
+  "starting_configuration": [
+    60,
+    20,
+    20
+  ],
+  "training_dark_range": [
+    0.45,
+    0.65
+  ],
+  "training_blur_sigma_range": [
+    0.9,
+    1.8
+  ],
+  "test_conditions": {
+    "clean": [
+      1.0,
+      0.0
+    ],
+    "dark": [
+      0.5,
+      0.0
+    ],
+    "blur": [
+      1.0,
+      1.5
+    ],
+    "strong_dark": [
+      0.35,
+      0.0
+    ],
+    "strong_blur": [
+      1.0,
+      2.5
+    ],
+    "combined": [
+      0.35,
+      2.5
+    ]
+  },
+  "methods": {
+    "fixed": {
+      "rounds": [
+        {
+          "round": 1,
+          "weakest": "blur",
+          "candidate_direction": null,
+          "feedback": {
+            "clean": {
+              "tp": 23401,
+              "fp": 6198,
+              "fn": 19662,
+              "iou": 0.4750411075698829,
+              "miss": 0.45658686111046604
+            },
+            "dark": {
+              "tp": 31572,
+              "fp": 15457,
+              "fn": 11491,
+              "iou": 0.5395078605604922,
+              "miss": 0.266841604161345
+            },
+            "blur": {
+              "tp": 22953,
+              "fp": 6931,
+              "fn": 20110,
+              "iou": 0.45911509381125737,
+              "miss": 0.4669902236258505
+            }
+          },
+          "branches": [
+            {
+              "configuration": [
+                60,
+                20,
+                20
+              ],
+              "loss": 0.3752005062997341,
+              "steps": 16,
+              "validation": {
+                "clean": {
+                  "tp": 28486,
+                  "fp": 5017,
+                  "fn": 16573,
+                  "iou": 0.5688553398833772,
+                  "miss": 0.3678066534987461
+                },
+                "dark": {
+                  "tp": 31985,
+                  "fp": 11003,
+                  "fn": 13074,
+                  "iou": 0.5705290571153366,
+                  "miss": 0.29015291062828735
+                },
+                "blur": {
+                  "tp": 30674,
+                  "fp": 6003,
+                  "fn": 14385,
+                  "iou": 0.600720692491481,
+                  "miss": 0.3192480969395681
+                }
+              },
+              "elapsed_seconds": 2.793248499976471
+            },
+            {
+              "configuration": [
+                60,
+                20,
+                20
+              ],
+              "loss": 0.3752005062997341,
+              "steps": 16,
+              "validation": {
+                "clean": {
+                  "tp": 28486,
+                  "fp": 5017,
+                  "fn": 16573,
+                  "iou": 0.5688553398833772,
+                  "miss": 0.3678066534987461
+                },
+                "dark": {
+                  "tp": 31985,
+                  "fp": 11003,
+                  "fn": 13074,
+                  "iou": 0.5705290571153366,
+                  "miss": 0.29015291062828735
+                },
+                "blur": {
+                  "tp": 30674,
+                  "fp": 6003,
+                  "fn": 14385,
+                  "iou": 0.600720692491481,
+                  "miss": 0.3192480969395681
+                }
+              },
+              "elapsed_seconds": 2.3772535000462085
+            },
+            {
+              "configuration": [
+                60,
+                20,
+                20
+              ],
+              "loss": 0.3752005062997341,
+              "steps": 16,
+              "validation": {
+                "clean": {
+                  "tp": 28486,
+                  "fp": 5017,
+                  "fn": 16573,
+                  "iou": 0.5688553398833772,
+                  "miss": 0.3678066534987461
+                },
+                "dark": {
+                  "tp": 31985,
+                  "fp": 11003,
+                  "fn": 13074,
+                  "iou": 0.5705290571153366,
+                  "miss": 0.29015291062828735
+                },
+                "blur": {
+                  "tp": 30674,
+                  "fp": 6003,
+                  "fn": 14385,
+                  "iou": 0.600720692491481,
+                  "miss": 0.3192480969395681
+                }
+              },
+              "elapsed_seconds": 2.4512099000276066
+            }
+          ],
+          "selected": 0,
+          "next_configuration": [
+            60,
+            20,
+            20
+          ]
+        },
+        {
+          "round": 2,
+          "weakest": "dark",
+          "candidate_direction": null,
+          "feedback": {
+            "clean": {
+              "tp": 23902,
+              "fp": 10163,
+              "fn": 19161,
+              "iou": 0.44906624581971216,
+              "miss": 0.44495274365464554
+            },
+            "dark": {
+              "tp": 27778,
+              "fp": 16327,
+              "fn": 15285,
+              "iou": 0.46772183869338274,
+              "miss": 0.354945080463507
+            },
+            "blur": {
+              "tp": 26117,
+              "fp": 12167,
+              "fn": 16946,
+              "iou": 0.4728770595690748,
+              "miss": 0.3935164758609479
+            }
+          },
+          "branches": [
+            {
+              "configuration": [
+                60,
+                20,
+                20
+              ],
+              "loss": 0.3692496381700039,
+              "steps": 16,
+              "validation": {
+                "clean": {
+                  "tp": 35792,
+                  "fp": 15796,
+                  "fn": 9267,
+                  "iou": 0.588152164982335,
+                  "miss": 0.20566368539026608
+                },
+                "dark": {
+                  "tp": 34772,
+                  "fp": 17337,
+                  "fn": 10287,
+                  "iou": 0.55727931277646,
+                  "miss": 0.22830067245167446
+                },
+                "blur": {
+                  "tp": 34242,
+                  "fp": 13423,
+                  "fn": 10817,
+                  "iou": 0.5855134913306659,
+                  "miss": 0.24006302847377883
+                }
+              },
+              "elapsed_seconds": 2.500136700051371
+            },
+            {
+              "configuration": [
+                60,
+                20,
+                20
+              ],
+              "loss": 0.3692496381700039,
+              "steps": 16,
+              "validation": {
+                "clean": {
+                  "tp": 35792,
+                  "fp": 15796,
+                  "fn": 9267,
+                  "iou": 0.588152164982335,
+                  "miss": 0.20566368539026608
+                },
+                "dark": {
+                  "tp": 34772,
+                  "fp": 17337,
+                  "fn": 10287,
+                  "iou": 0.55727931277646,
+                  "miss": 0.22830067245167446
+                },
+                "blur": {
+                  "tp": 34242,
+                  "fp": 13423,
+                  "fn": 10817,
+                  "iou": 0.5855134913306659,
+                  "miss": 0.24006302847377883
+                }
+              },
+              "elapsed_seconds": 2.5107654000166804
+            },
+            {
+              "configuration": [
+                60,
+                20,
+                20
+              ],
+              "loss": 0.3692496381700039,
+              "steps": 16,
+              "validation": {
+                "clean": {
+                  "tp": 35792,
+                  "fp": 15796,
+                  "fn": 9267,
+                  "iou": 0.588152164982335,
+                  "miss": 0.20566368539026608
+                },
+                "dark": {
+                  "tp": 34772,
+                  "fp": 17337,
+                  "fn": 10287,
+                  "iou": 0.55727931277646,
+                  "miss": 0.22830067245167446
+                },
+                "blur": {
+                  "tp": 34242,
+                  "fp": 13423,
+                  "fn": 10817,
+                  "iou": 0.5855134913306659,
+                  "miss": 0.24006302847377883
+                }
+              },
+              "elapsed_seconds": 2.5881983999861404
+            }
+          ],
+          "selected": 0,
+          "next_configuration": [
+            60,
+            20,
+            20
+          ]
+        },
+        {
+          "round": 3,
+          "weakest": "dark",
+          "candidate_direction": null,
+          "feedback": {
+            "clean": {
+              "tp": 36534,
+              "fp": 17393,
+              "fn": 6529,
+              "iou": 0.6043072647876141,
+              "miss": 0.15161507558693077
+            },
+            "dark": {
+              "tp": 31846,
+              "fp": 18543,
+              "fn": 11217,
+              "iou": 0.5169301691393695,
+              "miss": 0.2604788333372036
+            },
+            "blur": {
+              "tp": 35713,
+              "fp": 16391,
+              "fn": 7350,
+              "iou": 0.6006828808826993,
+              "miss": 0.17068016626802593
+            }
+          },
+          "branches": [
+            {
+              "configuration": [
+                60,
+                20,
+                20
+              ],
+              "loss": 0.35495298728346825,
+              "steps": 16,
+              "validation": {
+                "clean": {
+                  "tp": 23654,
+                  "fp": 5665,
+                  "fn": 21405,
+                  "iou": 0.4663275766895355,
+                  "miss": 0.47504383142102574
+                },
+                "dark": {
+                  "tp": 27020,
+                  "fp": 9026,
+                  "fn": 18039,
+                  "iou": 0.4995839881667745,
+                  "miss": 0.4003417741183781
+                },
+                "blur": {
+                  "tp": 24041,
+                  "fp": 6269,
+                  "fn": 21018,
+                  "iou": 0.4683798316708229,
+                  "miss": 0.4664550922124326
+                }
+              },
+              "elapsed_seconds": 2.5574421000201255
+            },
+            {
+              "configuration": [
+                60,
+                20,
+                20
+              ],
+              "loss": 0.35495298728346825,
+              "steps": 16,
+              "validation": {
+                "clean": {
+                  "tp": 23654,
+                  "fp": 5665,
+                  "fn": 21405,
+                  "iou": 0.4663275766895355,
+                  "miss": 0.47504383142102574
+                },
+                "dark": {
+                  "tp": 27020,
+                  "fp": 9026,
+                  "fn": 18039,
+                  "iou": 0.4995839881667745,
+                  "miss": 0.4003417741183781
+                },
+                "blur": {
+                  "tp": 24041,
+                  "fp": 6269,
+                  "fn": 21018,
+                  "iou": 0.4683798316708229,
+                  "miss": 0.4664550922124326
+                }
+              },
+              "elapsed_seconds": 2.443334700015839
+            },
+            {
+              "configuration": [
+                60,
+                20,
+                20
+              ],
+              "loss": 0.35495298728346825,
+              "steps": 16,
+              "validation": {
+                "clean": {
+                  "tp": 23654,
+                  "fp": 5665,
+                  "fn": 21405,
+                  "iou": 0.4663275766895355,
+                  "miss": 0.47504383142102574
+                },
+                "dark": {
+                  "tp": 27020,
+                  "fp": 9026,
+                  "fn": 18039,
+                  "iou": 0.4995839881667745,
+                  "miss": 0.4003417741183781
+                },
+                "blur": {
+                  "tp": 24041,
+                  "fp": 6269,
+                  "fn": 21018,
+                  "iou": 0.4683798316708229,
+                  "miss": 0.4664550922124326
+                }
+              },
+              "elapsed_seconds": 2.3895604999852367
+            }
+          ],
+          "selected": 0,
+          "next_configuration": [
+            60,
+            20,
+            20
+          ]
+        }
+      ],
+      "loop_seconds": 23.29694929998368,
+      "test": {
+        "clean": {
+          "tp": 70114,
+          "fp": 17640,
+          "fn": 57535,
+          "iou": 0.48258298976522657,
+          "miss": 0.45072816864996984
+        },
+        "dark": {
+          "tp": 71433,
+          "fp": 28087,
+          "fn": 56216,
+          "iou": 0.4586800739713361,
+          "miss": 0.440395146064599
+        },
+        "blur": {
+          "tp": 68305,
+          "fp": 20250,
+          "fn": 59344,
+          "iou": 0.4618354417541701,
+          "miss": 0.4648998425369568
+        },
+        "strong_dark": {
+          "tp": 73903,
+          "fp": 40375,
+          "fn": 53746,
+          "iou": 0.4398359758129791,
+          "miss": 0.42104520991155436
+        },
+        "strong_blur": {
+          "tp": 61347,
+          "fp": 19757,
+          "fn": 66302,
+          "iou": 0.4161770891279867,
+          "miss": 0.5194086910199062
+        },
+        "combined": {
+          "tp": 63458,
+          "fp": 46175,
+          "fn": 64191,
+          "iou": 0.36507041605301915,
+          "miss": 0.5028711544939639
+        }
+      }
+    },
+    "random": {
+      "rounds": [
+        {
+          "round": 1,
+          "weakest": "blur",
+          "candidate_direction": null,
+          "feedback": {
+            "clean": {
+              "tp": 23401,
+              "fp": 6198,
+              "fn": 19662,
+              "iou": 0.4750411075698829,
+              "miss": 0.45658686111046604
+            },
+            "dark": {
+              "tp": 31572,
+              "fp": 15457,
+              "fn": 11491,
+              "iou": 0.5395078605604922,
+              "miss": 0.266841604161345
+            },
+            "blur": {
+              "tp": 22953,
+              "fp": 6931,
+              "fn": 20110,
+              "iou": 0.45911509381125737,
+              "miss": 0.4669902236258505
+            }
+          },
+          "branches": [
+            {
+              "configuration": [
+                60,
+                20,
+                20
+              ],
+              "loss": 0.3752005062997341,
+              "steps": 16,
+              "validation": {
+                "clean": {
+                  "tp": 28486,
+                  "fp": 5017,
+                  "fn": 16573,
+                  "iou": 0.5688553398833772,
+                  "miss": 0.3678066534987461
+                },
+                "dark": {
+                  "tp": 31985,
+                  "fp": 11003,
+                  "fn": 13074,
+                  "iou": 0.5705290571153366,
+                  "miss": 0.29015291062828735
+                },
+                "blur": {
+                  "tp": 30674,
+                  "fp": 6003,
+                  "fn": 14385,
+                  "iou": 0.600720692491481,
+                  "miss": 0.3192480969395681
+                }
+              },
+              "elapsed_seconds": 2.4826069999835454
+            },
+            {
+              "configuration": [
+                70,
+                20,
+                10
+              ],
+              "loss": 0.37827540189027786,
+              "steps": 16,
+              "validation": {
+                "clean": {
+                  "tp": 31550,
+                  "fp": 7169,
+                  "fn": 13509,
+                  "iou": 0.6040821015547216,
+                  "miss": 0.2998069198162409
+                },
+                "dark": {
+                  "tp": 33828,
+                  "fp": 11993,
+                  "fn": 11231,
+                  "iou": 0.5929327630933183,
+                  "miss": 0.2492509820457622
+                },
+                "blur": {
+                  "tp": 31159,
+                  "fp": 6725,
+                  "fn": 13900,
+                  "iou": 0.6017109531901745,
+                  "miss": 0.30848443152311417
+                }
+              },
+              "elapsed_seconds": 2.3315685999696143,
+              "delta_worst": 0.02240370597798169,
+              "delta_clean": 0.03522676167134442
+            },
+            {
+              "configuration": [
+                50,
+                20,
+                30
+              ],
+              "loss": 0.3701629340648651,
+              "steps": 16,
+              "validation": {
+                "clean": {
+                  "tp": 26618,
+                  "fp": 4698,
+                  "fn": 18441,
+                  "iou": 0.5349599051389754,
+                  "miss": 0.4092634101955214
+                },
+                "dark": {
+                  "tp": 25493,
+                  "fp": 6288,
+                  "fn": 19566,
+                  "iou": 0.496484702124759,
+                  "miss": 0.43423067533678067
+                },
+                "blur": {
+                  "tp": 26775,
+                  "fp": 5034,
+                  "fn": 18284,
+                  "iou": 0.534505819176332,
+                  "miss": 0.40577908963803017
+                }
+              },
+              "elapsed_seconds": 2.3143964000046253,
+              "delta_worst": -0.07404435499057765,
+              "delta_clean": -0.03389543474440182
+            }
+          ],
+          "selected": 1,
+          "next_configuration": [
+            70,
+            20,
+            10
+          ]
+        },
+        {
+          "round": 2,
+          "weakest": "blur",
+          "candidate_direction": null,
+          "feedback": {
+            "clean": {
+              "tp": 28070,
+              "fp": 11875,
+              "fn": 14993,
+              "iou": 0.5109396046452365,
+              "miss": 0.3481643173954439
+            },
+            "dark": {
+              "tp": 30706,
+              "fp": 18311,
+              "fn": 12357,
+              "iou": 0.5003095773454558,
+              "miss": 0.28695167545224437
+            },
+            "blur": {
+              "tp": 26620,
+              "fp": 13342,
+              "fn": 16443,
+              "iou": 0.47194397659781934,
+              "miss": 0.3818359148224694
+            }
+          },
+          "branches": [
+            {
+              "configuration": [
+                70,
+                20,
+                10
+              ],
+              "loss": 0.3660471588373184,
+              "steps": 16,
+              "validation": {
+                "clean": {
+                  "tp": 38598,
+                  "fp": 22957,
+                  "fn": 6461,
+                  "iou": 0.5674841213832039,
+                  "miss": 0.14338977784682305
+                },
+                "dark": {
+                  "tp": 37403,
+                  "fp": 24014,
+                  "fn": 7656,
+                  "iou": 0.541499572915611,
+                  "miss": 0.16991056170798285
+                },
+                "blur": {
+                  "tp": 37509,
+                  "fp": 21729,
+                  "fn": 7550,
+                  "iou": 0.5616128645864527,
+                  "miss": 0.167558090503562
+                }
+              },
+              "elapsed_seconds": 2.411182200012263
+            },
+            {
+              "configuration": [
+                60,
+                20,
+                20
+              ],
+              "loss": 0.36749228462576866,
+              "steps": 16,
+              "validation": {
+                "clean": {
+                  "tp": 39496,
+                  "fp": 21427,
+                  "fn": 5563,
+                  "iou": 0.5940498751616882,
+                  "miss": 0.12346035198295569
+                },
+                "dark": {
+                  "tp": 37841,
+                  "fp": 20791,
+                  "fn": 7218,
+                  "iou": 0.5746545178435839,
+                  "miss": 0.16018997314631928
+                },
+                "blur": {
+                  "tp": 38038,
+                  "fp": 17413,
+                  "fn": 7021,
+                  "iou": 0.6088807785888077,
+                  "miss": 0.15581792760602764
+                }
+              },
+              "elapsed_seconds": 2.3662729999632575,
+              "delta_worst": 0.033154944927972885,
+              "delta_clean": 0.026565753778484247
+            },
+            {
+              "configuration": [
+                50,
+                40,
+                10
+              ],
+              "loss": 0.36096709966659546,
+              "steps": 16,
+              "validation": {
+                "clean": {
+                  "tp": 41304,
+                  "fp": 25931,
+                  "fn": 3755,
+                  "iou": 0.5818284265389492,
+                  "miss": 0.08333518276038084
+                },
+                "dark": {
+                  "tp": 41298,
+                  "fp": 31249,
+                  "fn": 3761,
+                  "iou": 0.5412014467683598,
+                  "miss": 0.08346834150780089
+                },
+                "blur": {
+                  "tp": 40855,
+                  "fp": 20956,
+                  "fn": 4204,
+                  "iou": 0.6188744982201015,
+                  "miss": 0.09329989569231452
+                }
+              },
+              "elapsed_seconds": 2.3968834000406787,
+              "delta_worst": -0.0002981261472512209,
+              "delta_clean": 0.014344305155745252
+            }
+          ],
+          "selected": 1,
+          "next_configuration": [
+            60,
+            20,
+            20
+          ]
+        },
+        {
+          "round": 3,
+          "weakest": "dark",
+          "candidate_direction": null,
+          "feedback": {
+            "clean": {
+              "tp": 36468,
+              "fp": 22855,
+              "fn": 6595,
+              "iou": 0.5532328043933372,
+              "miss": 0.15314771381464365
+            },
+            "dark": {
+              "tp": 34034,
+              "fp": 22320,
+              "fn": 9029,
+              "iou": 0.5205328602236056,
+              "miss": 0.20966955390938857
+            },
+            "blur": {
+              "tp": 36376,
+              "fp": 22183,
+              "fn": 6687,
+              "iou": 0.5575207675566318,
+              "miss": 0.1552841186169101
+            }
+          },
+          "branches": [
+            {
+              "configuration": [
+                60,
+                20,
+                20
+              ],
+              "loss": 0.3497721292078495,
+              "steps": 16,
+              "validation": {
+                "clean": {
+                  "tp": 27335,
+                  "fp": 5694,
+                  "fn": 17724,
+                  "iou": 0.5385888518905286,
+                  "miss": 0.3933509398788255
+                },
+                "dark": {
+                  "tp": 27341,
+                  "fp": 8247,
+                  "fn": 17718,
+                  "iou": 0.512906614640003,
+                  "miss": 0.3932177811314055
+                },
+                "blur": {
+                  "tp": 26081,
+                  "fp": 5726,
+                  "fn": 18978,
+                  "iou": 0.5135571527025696,
+                  "miss": 0.42118111808961584
+                }
+              },
+              "elapsed_seconds": 2.4778045999701135
+            },
+            {
+              "configuration": [
+                50,
+                20,
+                30
+              ],
+              "loss": 0.3483402170240879,
+              "steps": 16,
+              "validation": {
+                "clean": {
+                  "tp": 22836,
+                  "fp": 4886,
+                  "fn": 22223,
+                  "iou": 0.45722294523976376,
+                  "miss": 0.49319780731929247
+                },
+                "dark": {
+                  "tp": 23370,
+                  "fp": 6217,
+                  "fn": 21689,
+                  "iou": 0.4557687807161245,
+                  "miss": 0.4813466787989081
+                },
+                "blur": {
+                  "tp": 22698,
+                  "fp": 5327,
+                  "fn": 22361,
+                  "iou": 0.450482276822927,
+                  "miss": 0.4962604585099536
+                }
+              },
+              "elapsed_seconds": 2.5067356000072323,
+              "delta_worst": -0.06242433781707596,
+              "delta_clean": -0.08136590665076487
+            },
+            {
+              "configuration": [
+                40,
+                40,
+                20
+              ],
+              "loss": 0.3537093475461006,
+              "steps": 16,
+              "validation": {
+                "clean": {
+                  "tp": 13855,
+                  "fp": 1857,
+                  "fn": 31204,
+                  "iou": 0.2953150311194475,
+                  "miss": 0.6925142590825363
+                },
+                "dark": {
+                  "tp": 22829,
+                  "fp": 6569,
+                  "fn": 22230,
+                  "iou": 0.44218253660804213,
+                  "miss": 0.49335315919128253
+                },
+                "blur": {
+                  "tp": 14853,
+                  "fp": 2553,
+                  "fn": 30206,
+                  "iou": 0.31195916995715367,
+                  "miss": 0.670365520761668
+                }
+              },
+              "elapsed_seconds": 2.3819791999994777,
+              "delta_worst": -0.2009474446828493,
+              "delta_clean": -0.24327382077108112
+            }
+          ],
+          "selected": 0,
+          "next_configuration": [
+            60,
+            20,
+            20
+          ]
+        }
+      ],
+      "loop_seconds": 22.293100900016725,
+      "test": {
+        "clean": {
+          "tp": 73087,
+          "fp": 20669,
+          "fn": 54562,
+          "iou": 0.4927722865734436,
+          "miss": 0.4274377394260825
+        },
+        "dark": {
+          "tp": 73667,
+          "fp": 25325,
+          "fn": 53982,
+          "iou": 0.4815654947899643,
+          "miss": 0.42289402972212864
+        },
+        "blur": {
+          "tp": 71503,
+          "fp": 21518,
+          "fn": 56146,
+          "iou": 0.4793486495002246,
+          "miss": 0.4398467673072253
+        },
+        "strong_dark": {
+          "tp": 72634,
+          "fp": 30143,
+          "fn": 55015,
+          "iou": 0.46031484485905494,
+          "miss": 0.43098653338451537
+        },
+        "strong_blur": {
+          "tp": 63694,
+          "fp": 20038,
+          "fn": 63955,
+          "iou": 0.4312769573489881,
+          "miss": 0.5010223346833896
+        },
+        "combined": {
+          "tp": 62137,
+          "fp": 34100,
+          "fn": 65512,
+          "iou": 0.3841569345096415,
+          "miss": 0.5132198450438311
+        }
+      }
+    },
+    "feedback": {
+      "rounds": [
+        {
+          "round": 1,
+          "weakest": "blur",
+          "candidate_direction": "blur",
+          "feedback": {
+            "clean": {
+              "tp": 23401,
+              "fp": 6198,
+              "fn": 19662,
+              "iou": 0.4750411075698829,
+              "miss": 0.45658686111046604
+            },
+            "dark": {
+              "tp": 31572,
+              "fp": 15457,
+              "fn": 11491,
+              "iou": 0.5395078605604922,
+              "miss": 0.266841604161345
+            },
+            "blur": {
+              "tp": 22953,
+              "fp": 6931,
+              "fn": 20110,
+              "iou": 0.45911509381125737,
+              "miss": 0.4669902236258505
+            }
+          },
+          "branches": [
+            {
+              "configuration": [
+                60,
+                20,
+                20
+              ],
+              "loss": 0.3752005062997341,
+              "steps": 16,
+              "validation": {
+                "clean": {
+                  "tp": 28486,
+                  "fp": 5017,
+                  "fn": 16573,
+                  "iou": 0.5688553398833772,
+                  "miss": 0.3678066534987461
+                },
+                "dark": {
+                  "tp": 31985,
+                  "fp": 11003,
+                  "fn": 13074,
+                  "iou": 0.5705290571153366,
+                  "miss": 0.29015291062828735
+                },
+                "blur": {
+                  "tp": 30674,
+                  "fp": 6003,
+                  "fn": 14385,
+                  "iou": 0.600720692491481,
+                  "miss": 0.3192480969395681
+                }
+              },
+              "elapsed_seconds": 2.384055799979251
+            },
+            {
+              "configuration": [
+                50,
+                20,
+                30
+              ],
+              "loss": 0.3701629340648651,
+              "steps": 16,
+              "validation": {
+                "clean": {
+                  "tp": 26618,
+                  "fp": 4698,
+                  "fn": 18441,
+                  "iou": 0.5349599051389754,
+                  "miss": 0.4092634101955214
+                },
+                "dark": {
+                  "tp": 25493,
+                  "fp": 6288,
+                  "fn": 19566,
+                  "iou": 0.496484702124759,
+                  "miss": 0.43423067533678067
+                },
+                "blur": {
+                  "tp": 26775,
+                  "fp": 5034,
+                  "fn": 18284,
+                  "iou": 0.534505819176332,
+                  "miss": 0.40577908963803017
+                }
+              },
+              "elapsed_seconds": 2.446403799986001,
+              "delta_worst": -0.07404435499057765,
+              "delta_clean": -0.03389543474440182
+            },
+            {
+              "configuration": [
+                40,
+                20,
+                40
+              ],
+              "loss": 0.3818237632513046,
+              "steps": 16,
+              "validation": {
+                "clean": {
+                  "tp": 36328,
+                  "fp": 12488,
+                  "fn": 8731,
+                  "iou": 0.6312753054025405,
+                  "miss": 0.1937681706207417
+                },
+                "dark": {
+                  "tp": 38362,
+                  "fp": 21521,
+                  "fn": 6697,
+                  "iou": 0.5761790327425653,
+                  "miss": 0.14862735524534498
+                },
+                "blur": {
+                  "tp": 34072,
+                  "fp": 7935,
+                  "fn": 10987,
+                  "iou": 0.6429407102690871,
+                  "miss": 0.24383585965068022
+                }
+              },
+              "elapsed_seconds": 2.349973400007002,
+              "delta_worst": 0.005649975627228687,
+              "delta_clean": 0.06241996551916329
+            }
+          ],
+          "selected": 0,
+          "next_configuration": [
+            60,
+            20,
+            20
+          ]
+        },
+        {
+          "round": 2,
+          "weakest": "dark",
+          "candidate_direction": "dark",
+          "feedback": {
+            "clean": {
+              "tp": 23902,
+              "fp": 10163,
+              "fn": 19161,
+              "iou": 0.44906624581971216,
+              "miss": 0.44495274365464554
+            },
+            "dark": {
+              "tp": 27778,
+              "fp": 16327,
+              "fn": 15285,
+              "iou": 0.46772183869338274,
+              "miss": 0.354945080463507
+            },
+            "blur": {
+              "tp": 26117,
+              "fp": 12167,
+              "fn": 16946,
+              "iou": 0.4728770595690748,
+              "miss": 0.3935164758609479
+            }
+          },
+          "branches": [
+            {
+              "configuration": [
+                60,
+                20,
+                20
+              ],
+              "loss": 0.3692496381700039,
+              "steps": 16,
+              "validation": {
+                "clean": {
+                  "tp": 35792,
+                  "fp": 15796,
+                  "fn": 9267,
+                  "iou": 0.588152164982335,
+                  "miss": 0.20566368539026608
+                },
+                "dark": {
+                  "tp": 34772,
+                  "fp": 17337,
+                  "fn": 10287,
+                  "iou": 0.55727931277646,
+                  "miss": 0.22830067245167446
+                },
+                "blur": {
+                  "tp": 34242,
+                  "fp": 13423,
+                  "fn": 10817,
+                  "iou": 0.5855134913306659,
+                  "miss": 0.24006302847377883
+                }
+              },
+              "elapsed_seconds": 2.4378863999736495
+            },
+            {
+              "configuration": [
+                50,
+                30,
+                20
+              ],
+              "loss": 0.36457524821162224,
+              "steps": 16,
+              "validation": {
+                "clean": {
+                  "tp": 36906,
+                  "fp": 18898,
+                  "fn": 8153,
+                  "iou": 0.5770439514048501,
+                  "miss": 0.18094054461927694
+                },
+                "dark": {
+                  "tp": 36127,
+                  "fp": 13987,
+                  "fn": 8932,
+                  "iou": 0.6118450022016733,
+                  "miss": 0.19822898865931335
+                },
+                "blur": {
+                  "tp": 36834,
+                  "fp": 15414,
+                  "fn": 8225,
+                  "iou": 0.6090982752633407,
+                  "miss": 0.18253844958831755
+                }
+              },
+              "elapsed_seconds": 2.431242599966936,
+              "delta_worst": 0.05181896248688067,
+              "delta_clean": -0.011108213577484927
+            },
+            {
+              "configuration": [
+                40,
+                40,
+                20
+              ],
+              "loss": 0.3716677986085415,
+              "steps": 16,
+              "validation": {
+                "clean": {
+                  "tp": 30815,
+                  "fp": 11405,
+                  "fn": 14244,
+                  "iou": 0.5457459620289034,
+                  "miss": 0.316118866375197
+                },
+                "dark": {
+                  "tp": 29708,
+                  "fp": 13164,
+                  "fn": 15351,
+                  "iou": 0.5102450921457156,
+                  "miss": 0.34068665527419606
+                },
+                "blur": {
+                  "tp": 29825,
+                  "fp": 9175,
+                  "fn": 15234,
+                  "iou": 0.5499317771139876,
+                  "miss": 0.3380900596995051
+                }
+              },
+              "elapsed_seconds": 2.459723000007216,
+              "delta_worst": -0.04703422063074447,
+              "delta_clean": -0.04240620295343167
+            }
+          ],
+          "selected": 0,
+          "next_configuration": [
+            60,
+            20,
+            20
+          ]
+        },
+        {
+          "round": 3,
+          "weakest": "dark",
+          "candidate_direction": "dark",
+          "feedback": {
+            "clean": {
+              "tp": 36534,
+              "fp": 17393,
+              "fn": 6529,
+              "iou": 0.6043072647876141,
+              "miss": 0.15161507558693077
+            },
+            "dark": {
+              "tp": 31846,
+              "fp": 18543,
+              "fn": 11217,
+              "iou": 0.5169301691393695,
+              "miss": 0.2604788333372036
+            },
+            "blur": {
+              "tp": 35713,
+              "fp": 16391,
+              "fn": 7350,
+              "iou": 0.6006828808826993,
+              "miss": 0.17068016626802593
+            }
+          },
+          "branches": [
+            {
+              "configuration": [
+                60,
+                20,
+                20
+              ],
+              "loss": 0.35495298728346825,
+              "steps": 16,
+              "validation": {
+                "clean": {
+                  "tp": 23654,
+                  "fp": 5665,
+                  "fn": 21405,
+                  "iou": 0.4663275766895355,
+                  "miss": 0.47504383142102574
+                },
+                "dark": {
+                  "tp": 27020,
+                  "fp": 9026,
+                  "fn": 18039,
+                  "iou": 0.4995839881667745,
+                  "miss": 0.4003417741183781
+                },
+                "blur": {
+                  "tp": 24041,
+                  "fp": 6269,
+                  "fn": 21018,
+                  "iou": 0.4683798316708229,
+                  "miss": 0.4664550922124326
+                }
+              },
+              "elapsed_seconds": 2.4566631999914534
+            },
+            {
+              "configuration": [
+                50,
+                30,
+                20
+              ],
+              "loss": 0.3617747277021408,
+              "steps": 16,
+              "validation": {
+                "clean": {
+                  "tp": 24707,
+                  "fp": 7216,
+                  "fn": 20352,
+                  "iou": 0.47263510282161647,
+                  "miss": 0.4516744712488071
+                },
+                "dark": {
+                  "tp": 27397,
+                  "fp": 10032,
+                  "fn": 17662,
+                  "iou": 0.49730445989363053,
+                  "miss": 0.39197496615548505
+                },
+                "blur": {
+                  "tp": 24247,
+                  "fp": 7018,
+                  "fn": 20812,
+                  "iou": 0.4655990168404478,
+                  "miss": 0.4618833085510109
+                }
+              },
+              "elapsed_seconds": 2.618813900044188,
+              "delta_worst": -0.0027808148303751223,
+              "delta_clean": 0.006307526132080965
+            },
+            {
+              "configuration": [
+                40,
+                40,
+                20
+              ],
+              "loss": 0.3640810027718544,
+              "steps": 16,
+              "validation": {
+                "clean": {
+                  "tp": 22657,
+                  "fp": 3437,
+                  "fn": 22402,
+                  "iou": 0.4671931705707687,
+                  "miss": 0.49717037661732394
+                },
+                "dark": {
+                  "tp": 18831,
+                  "fp": 2618,
+                  "fn": 26228,
+                  "iou": 0.39497032111919794,
+                  "miss": 0.5820812712221753
+                },
+                "blur": {
+                  "tp": 19917,
+                  "fp": 2454,
+                  "fn": 25142,
+                  "iou": 0.4191905373266264,
+                  "miss": 0.5579795379391465
+                }
+              },
+              "elapsed_seconds": 2.4563649999909103,
+              "delta_worst": -0.07340951055162498,
+              "delta_clean": 0.0008655938812331954
+            }
+          ],
+          "selected": 0,
+          "next_configuration": [
+            60,
+            20,
+            20
+          ]
+        }
+      ],
+      "loop_seconds": 22.719949099991936,
+      "test": {
+        "clean": {
+          "tp": 70114,
+          "fp": 17640,
+          "fn": 57535,
+          "iou": 0.48258298976522657,
+          "miss": 0.45072816864996984
+        },
+        "dark": {
+          "tp": 71433,
+          "fp": 28087,
+          "fn": 56216,
+          "iou": 0.4586800739713361,
+          "miss": 0.440395146064599
+        },
+        "blur": {
+          "tp": 68305,
+          "fp": 20250,
+          "fn": 59344,
+          "iou": 0.4618354417541701,
+          "miss": 0.4648998425369568
+        },
+        "strong_dark": {
+          "tp": 73903,
+          "fp": 40375,
+          "fn": 53746,
+          "iou": 0.4398359758129791,
+          "miss": 0.42104520991155436
+        },
+        "strong_blur": {
+          "tp": 61347,
+          "fp": 19757,
+          "fn": 66302,
+          "iou": 0.4161770891279867,
+          "miss": 0.5194086910199062
+        },
+        "combined": {
+          "tp": 63458,
+          "fp": 46175,
+          "fn": 64191,
+          "iou": 0.36507041605301915,
+          "miss": 0.5028711544939639
+        }
+      }
+    },
+    "swapped": {
+      "rounds": [
+        {
+          "round": 1,
+          "weakest": "blur",
+          "candidate_direction": "dark",
+          "feedback": {
+            "clean": {
+              "tp": 23401,
+              "fp": 6198,
+              "fn": 19662,
+              "iou": 0.4750411075698829,
+              "miss": 0.45658686111046604
+            },
+            "dark": {
+              "tp": 31572,
+              "fp": 15457,
+              "fn": 11491,
+              "iou": 0.5395078605604922,
+              "miss": 0.266841604161345
+            },
+            "blur": {
+              "tp": 22953,
+              "fp": 6931,
+              "fn": 20110,
+              "iou": 0.45911509381125737,
+              "miss": 0.4669902236258505
+            }
+          },
+          "branches": [
+            {
+              "configuration": [
+                60,
+                20,
+                20
+              ],
+              "loss": 0.3752005062997341,
+              "steps": 16,
+              "validation": {
+                "clean": {
+                  "tp": 28486,
+                  "fp": 5017,
+                  "fn": 16573,
+                  "iou": 0.5688553398833772,
+                  "miss": 0.3678066534987461
+                },
+                "dark": {
+                  "tp": 31985,
+                  "fp": 11003,
+                  "fn": 13074,
+                  "iou": 0.5705290571153366,
+                  "miss": 0.29015291062828735
+                },
+                "blur": {
+                  "tp": 30674,
+                  "fp": 6003,
+                  "fn": 14385,
+                  "iou": 0.600720692491481,
+                  "miss": 0.3192480969395681
+                }
+              },
+              "elapsed_seconds": 2.4281995000201277
+            },
+            {
+              "configuration": [
+                50,
+                30,
+                20
+              ],
+              "loss": 0.3726416826248169,
+              "steps": 16,
+              "validation": {
+                "clean": {
+                  "tp": 29666,
+                  "fp": 5486,
+                  "fn": 15393,
+                  "iou": 0.5869225442674845,
+                  "miss": 0.3416187665061364
+                },
+                "dark": {
+                  "tp": 30789,
+                  "fp": 13016,
+                  "fn": 14270,
+                  "iou": 0.530159276797245,
+                  "miss": 0.3166958876140172
+                },
+                "blur": {
+                  "tp": 29699,
+                  "fp": 5867,
+                  "fn": 15360,
+                  "iou": 0.5831795153752504,
+                  "miss": 0.3408863933953261
+                }
+              },
+              "elapsed_seconds": 2.3497028999845497,
+              "delta_worst": -0.040369780318091686,
+              "delta_clean": 0.01806720438410725
+            },
+            {
+              "configuration": [
+                40,
+                40,
+                20
+              ],
+              "loss": 0.37443552166223526,
+              "steps": 16,
+              "validation": {
+                "clean": {
+                  "tp": 32551,
+                  "fp": 6729,
+                  "fn": 12508,
+                  "iou": 0.6285432918822893,
+                  "miss": 0.27759160212166273
+                },
+                "dark": {
+                  "tp": 29257,
+                  "fp": 9391,
+                  "fn": 15802,
+                  "iou": 0.5373186409550046,
+                  "miss": 0.35069575445526974
+                },
+                "blur": {
+                  "tp": 30947,
+                  "fp": 6421,
+                  "fn": 14112,
+                  "iou": 0.6011460761460762,
+                  "miss": 0.3131893739319559
+                }
+              },
+              "elapsed_seconds": 2.4724796999944374,
+              "delta_worst": -0.033210416160332046,
+              "delta_clean": 0.05968795199891208
+            }
+          ],
+          "selected": 0,
+          "next_configuration": [
+            60,
+            20,
+            20
+          ]
+        },
+        {
+          "round": 2,
+          "weakest": "dark",
+          "candidate_direction": "blur",
+          "feedback": {
+            "clean": {
+              "tp": 23902,
+              "fp": 10163,
+              "fn": 19161,
+              "iou": 0.44906624581971216,
+              "miss": 0.44495274365464554
+            },
+            "dark": {
+              "tp": 27778,
+              "fp": 16327,
+              "fn": 15285,
+              "iou": 0.46772183869338274,
+              "miss": 0.354945080463507
+            },
+            "blur": {
+              "tp": 26117,
+              "fp": 12167,
+              "fn": 16946,
+              "iou": 0.4728770595690748,
+              "miss": 0.3935164758609479
+            }
+          },
+          "branches": [
+            {
+              "configuration": [
+                60,
+                20,
+                20
+              ],
+              "loss": 0.3692496381700039,
+              "steps": 16,
+              "validation": {
+                "clean": {
+                  "tp": 35792,
+                  "fp": 15796,
+                  "fn": 9267,
+                  "iou": 0.588152164982335,
+                  "miss": 0.20566368539026608
+                },
+                "dark": {
+                  "tp": 34772,
+                  "fp": 17337,
+                  "fn": 10287,
+                  "iou": 0.55727931277646,
+                  "miss": 0.22830067245167446
+                },
+                "blur": {
+                  "tp": 34242,
+                  "fp": 13423,
+                  "fn": 10817,
+                  "iou": 0.5855134913306659,
+                  "miss": 0.24006302847377883
+                }
+              },
+              "elapsed_seconds": 2.5015556999715045
+            },
+            {
+              "configuration": [
+                50,
+                20,
+                30
+              ],
+              "loss": 0.3645208440721035,
+              "steps": 16,
+              "validation": {
+                "clean": {
+                  "tp": 29998,
+                  "fp": 8770,
+                  "fn": 15061,
+                  "iou": 0.5572832488064055,
+                  "miss": 0.3342506491488937
+                },
+                "dark": {
+                  "tp": 34292,
+                  "fp": 17377,
+                  "fn": 10767,
+                  "iou": 0.549234416042027,
+                  "miss": 0.2389533722452784
+                },
+                "blur": {
+                  "tp": 30916,
+                  "fp": 8132,
+                  "fn": 14143,
+                  "iou": 0.581226147280555,
+                  "miss": 0.31387736079362616
+                }
+              },
+              "elapsed_seconds": 2.4364533000043593,
+              "delta_worst": -0.008044896734432982,
+              "delta_clean": -0.030868916175929573
+            },
+            {
+              "configuration": [
+                40,
+                20,
+                40
+              ],
+              "loss": 0.3702562563121319,
+              "steps": 16,
+              "validation": {
+                "clean": {
+                  "tp": 34747,
+                  "fp": 12896,
+                  "fn": 10312,
+                  "iou": 0.5995513760676386,
+                  "miss": 0.22885550056592469
+                },
+                "dark": {
+                  "tp": 34522,
+                  "fp": 18541,
+                  "fn": 10537,
+                  "iou": 0.5427987421383648,
+                  "miss": 0.2338489535941765
+                },
+                "blur": {
+                  "tp": 34262,
+                  "fp": 11964,
+                  "fn": 10797,
+                  "iou": 0.6008452729600336,
+                  "miss": 0.23961916598237865
+                }
+              },
+              "elapsed_seconds": 2.5317958999658003,
+              "delta_worst": -0.01448057063809527,
+              "delta_clean": 0.011399211085303618
+            }
+          ],
+          "selected": 0,
+          "next_configuration": [
+            60,
+            20,
+            20
+          ]
+        },
+        {
+          "round": 3,
+          "weakest": "dark",
+          "candidate_direction": "blur",
+          "feedback": {
+            "clean": {
+              "tp": 36534,
+              "fp": 17393,
+              "fn": 6529,
+              "iou": 0.6043072647876141,
+              "miss": 0.15161507558693077
+            },
+            "dark": {
+              "tp": 31846,
+              "fp": 18543,
+              "fn": 11217,
+              "iou": 0.5169301691393695,
+              "miss": 0.2604788333372036
+            },
+            "blur": {
+              "tp": 35713,
+              "fp": 16391,
+              "fn": 7350,
+              "iou": 0.6006828808826993,
+              "miss": 0.17068016626802593
+            }
+          },
+          "branches": [
+            {
+              "configuration": [
+                60,
+                20,
+                20
+              ],
+              "loss": 0.35495298728346825,
+              "steps": 16,
+              "validation": {
+                "clean": {
+                  "tp": 23654,
+                  "fp": 5665,
+                  "fn": 21405,
+                  "iou": 0.4663275766895355,
+                  "miss": 0.47504383142102574
+                },
+                "dark": {
+                  "tp": 27020,
+                  "fp": 9026,
+                  "fn": 18039,
+                  "iou": 0.4995839881667745,
+                  "miss": 0.4003417741183781
+                },
+                "blur": {
+                  "tp": 24041,
+                  "fp": 6269,
+                  "fn": 21018,
+                  "iou": 0.4683798316708229,
+                  "miss": 0.4664550922124326
+                }
+              },
+              "elapsed_seconds": 2.5475815000245348
+            },
+            {
+              "configuration": [
+                50,
+                20,
+                30
+              ],
+              "loss": 0.35077258571982384,
+              "steps": 16,
+              "validation": {
+                "clean": {
+                  "tp": 25552,
+                  "fp": 5429,
+                  "fn": 19507,
+                  "iou": 0.5061004595151323,
+                  "miss": 0.43292128098715016
+                },
+                "dark": {
+                  "tp": 29950,
+                  "fp": 12451,
+                  "fn": 15109,
+                  "iou": 0.5207789949573988,
+                  "miss": 0.3353159191282541
+                },
+                "blur": {
+                  "tp": 25758,
+                  "fp": 5356,
+                  "fn": 19301,
+                  "iou": 0.5109193692353466,
+                  "miss": 0.42834949732572847
+                }
+              },
+              "elapsed_seconds": 2.451409900037106,
+              "delta_worst": 0.04253953756452372,
+              "delta_clean": 0.03977288282559677
+            },
+            {
+              "configuration": [
+                40,
+                20,
+                40
+              ],
+              "loss": 0.36017998680472374,
+              "steps": 16,
+              "validation": {
+                "clean": {
+                  "tp": 25887,
+                  "fp": 5263,
+                  "fn": 19172,
+                  "iou": 0.5144270895433409,
+                  "miss": 0.42548658425619745
+                },
+                "dark": {
+                  "tp": 19409,
+                  "fp": 3376,
+                  "fn": 25650,
+                  "iou": 0.40072261794157116,
+                  "miss": 0.5692536452207106
+                },
+                "blur": {
+                  "tp": 24249,
+                  "fp": 3977,
+                  "fn": 20810,
+                  "iou": 0.49451423444000325,
+                  "miss": 0.4618389223018709
+                }
+              },
+              "elapsed_seconds": 2.4168824999942444,
+              "delta_worst": -0.06765721372925176,
+              "delta_clean": 0.048099512853805426
+            }
+          ],
+          "selected": 1,
+          "next_configuration": [
+            50,
+            20,
+            30
+          ]
+        }
+      ],
+      "loop_seconds": 22.77383339998778,
+      "test": {
+        "clean": {
+          "tp": 70156,
+          "fp": 20845,
+          "fn": 57493,
+          "iou": 0.4724500653225046,
+          "miss": 0.4503991413955456
+        },
+        "dark": {
+          "tp": 81559,
+          "fp": 44333,
+          "fn": 46090,
+          "iou": 0.47422986126455097,
+          "miss": 0.36106824181936403
+        },
+        "blur": {
+          "tp": 70959,
+          "fp": 24018,
+          "fn": 56690,
+          "iou": 0.4678605101966809,
+          "miss": 0.44410845365024404
+        },
+        "strong_dark": {
+          "tp": 95234,
+          "fp": 87294,
+          "fn": 32415,
+          "iou": 0.4430663012984838,
+          "miss": 0.25393853457528065
+        },
+        "strong_blur": {
+          "tp": 67284,
+          "fp": 24848,
+          "fn": 60365,
+          "iou": 0.44121523702105614,
+          "miss": 0.47289833841236517
+        },
+        "combined": {
+          "tp": 96701,
+          "fp": 113267,
+          "fn": 30948,
+          "iou": 0.4013888658287536,
+          "miss": 0.2424460826171768
+        }
+      }
+    }
+  },
+  "initial_test": {
+    "clean": {
+      "tp": 70699,
+      "fp": 21034,
+      "fn": 56950,
+      "iou": 0.47550157045526387,
+      "miss": 0.44614528903477507
+    },
+    "dark": {
+      "tp": 95550,
+      "fp": 51933,
+      "fn": 32099,
+      "iou": 0.5320689155928768,
+      "miss": 0.25146299618485063
+    },
+    "blur": {
+      "tp": 69777,
+      "fp": 23905,
+      "fn": 57872,
+      "iou": 0.4604101508373253,
+      "miss": 0.45336822066761195
+    },
+    "strong_dark": {
+      "tp": 101604,
+      "fp": 70039,
+      "fn": 26045,
+      "iou": 0.5139613937113027,
+      "miss": 0.2040360676542707
+    },
+    "strong_blur": {
+      "tp": 64345,
+      "fp": 24304,
+      "fn": 63304,
+      "iou": 0.4234533046402506,
+      "miss": 0.49592241223981387
+    },
+    "combined": {
+      "tp": 91820,
+      "fp": 60091,
+      "fn": 35829,
+      "iou": 0.48908064344305957,
+      "miss": 0.28068374997062256
+    }
+  },
+  "seconds_total": 112.82838949997677
+}
